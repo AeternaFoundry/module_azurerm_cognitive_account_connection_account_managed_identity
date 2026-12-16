@@ -42,7 +42,7 @@ EOT
         contains(["AIServices", "AzureKeyVault", "AzureOpenAI", "AzureStorageAccount"], v.category)
       )
     ])
-    error_message = "must be one of: AIServices, AzureKeyVault, AzureOpenAI, AzureStorageAccount"
+    error_message = "must be one of: \"AIServices\", \"AzureKeyVault\", \"AzureOpenAI\", \"AzureStorageAccount\""
   }
   validation {
     condition = alltrue([
